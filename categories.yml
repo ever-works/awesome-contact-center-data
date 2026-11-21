@@ -1,0 +1,12 @@
+- id: ccaas-platforms
+  name: "CCaaS Platforms"
+- id: ai-contact-center
+  name: "AI Contact Center"
+- id: open-source-and-self-hosted
+  name: "Open-Source & Self-Hosted"
+- id: workforce-management
+  name: "Workforce Management"
+- id: outbound-dialers
+  name: "Outbound Dialers"
+- id: quality-management
+  name: "Quality Management"

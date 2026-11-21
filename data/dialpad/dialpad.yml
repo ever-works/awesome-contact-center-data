@@ -1,0 +1,13 @@
+name: "Dialpad"
+description: "AI-powered business communications and contact center platform. Provides voice, messaging, video, and contact center features with real-time transcription. Paid subscription with per-seat pricing."
+source_url: "https://www.dialpad.com/"
+category: "CCaaS Platforms"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+  - "ai-powered"
+  - "ccaas"
+icon_url: "https://icons.duckduckgo.com/ip3/www.dialpad.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.dialpad.com/>\n"
+updated_at: "2026-11-21 12:49"

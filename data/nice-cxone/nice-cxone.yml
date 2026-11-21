@@ -1,0 +1,13 @@
+name: "NICE CXone"
+description: "Cloud contact center platform with omnichannel routing, analytics, and workforce management. Designed for large enterprises managing high-volume customer interactions. Paid subscription with enterprise licensing."
+source_url: "https://www.nice.com/"
+category: "CCaaS Platforms"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+  - "omnichannel"
+  - "ccaas"
+icon_url: "https://icons.duckduckgo.com/ip3/www.nice.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.nice.com/>\n"
+updated_at: "2026-11-21 12:49"

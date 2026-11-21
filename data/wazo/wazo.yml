@@ -1,0 +1,13 @@
+name: "Wazo"
+description: "Open-source unified communications and contact center platform. Provides PBX, call center, and collaboration features for self-hosted deployment. Available under the GPL license with community and commercial support options."
+source_url: "https://wazo.io/"
+category: "Open-Source & Self-Hosted"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+  - "pbx"
+  - "gpl"
+icon_url: "https://icons.duckduckgo.com/ip3/wazo.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://wazo.io/>\n- Repository: <https://github.com/wazo-pbx>\n\nLicense: GPLv3.\n"
+updated_at: "2026-11-21 12:49"

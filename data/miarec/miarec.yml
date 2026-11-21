@@ -1,0 +1,13 @@
+name: "MiaRec"
+description: "Call recording and quality management platform for contact centers. Provides screen recording, sentiment analysis, and compliance tools. Paid subscription with cloud and on-premises deployment."
+source_url: "https://www.miarec.com/"
+category: "Quality Management"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+  - "call-recording"
+  - "quality-management"
+icon_url: "https://icons.duckduckgo.com/ip3/www.miarec.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.miarec.com/>\n"
+updated_at: "2026-11-21 12:49"

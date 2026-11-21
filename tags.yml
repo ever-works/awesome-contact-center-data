@@ -1,0 +1,56 @@
+- id: paid
+  name: "Paid"
+- id: enterprise
+  name: "Enterprise"
+- id: api
+  name: "API"
+- id: omnichannel
+  name: "Omnichannel"
+- id: ccaas
+  name: "CCaaS"
+- id: ai-powered
+  name: "AI-Powered"
+- id: aws
+  name: "AWS"
+- id: pay-per-use
+  name: "Pay-per-use"
+- id: programmable
+  name: "Programmable"
+- id: unified-communications
+  name: "Unified Communications"
+- id: smb
+  name: "SMB"
+- id: open-source
+  name: "Open Source"
+- id: self-hosted
+  name: "Self-Hosted"
+- id: pbx
+  name: "PBX"
+- id: gpl
+  name: "GPL"
+- id: google-cloud
+  name: "Google Cloud"
+- id: conversational-ai
+  name: "Conversational AI"
+- id: chatbot
+  name: "Chatbot"
+- id: voip
+  name: "VoIP"
+- id: sbc
+  name: "SBC"
+- id: workforce-management
+  name: "Workforce Management"
+- id: quality-management
+  name: "Quality Management"
+- id: forecasting
+  name: "Forecasting"
+- id: sales
+  name: "Sales"
+- id: power-dialer
+  name: "Power Dialer"
+- id: outbound
+  name: "Outbound"
+- id: sms
+  name: "SMS"
+- id: call-recording
+  name: "Call Recording"

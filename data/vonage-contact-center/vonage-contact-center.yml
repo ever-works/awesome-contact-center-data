@@ -1,0 +1,12 @@
+name: "Vonage Contact Center"
+description: "Cloud contact center solution for inbound and outbound communications. Offers omnichannel routing, CRM integration, and workforce optimization. Paid subscription with enterprise and SMB options."
+source_url: "https://www.vonage.com/"
+category: "CCaaS Platforms"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+  - "ccaas"
+icon_url: "https://icons.duckduckgo.com/ip3/www.vonage.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.vonage.com/>\n"
+updated_at: "2026-11-21 12:49"

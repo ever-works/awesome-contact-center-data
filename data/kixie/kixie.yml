@@ -1,0 +1,13 @@
+name: "Kixie"
+description: "Sales engagement and outbound dialing platform for teams. Provides power dialing, local presence, and CRM integration. Paid subscription with per-user pricing."
+source_url: "https://kixie.com/"
+category: "Outbound Dialers"
+tags:
+  - "paid"
+  - "api"
+  - "sales"
+  - "power-dialer"
+  - "outbound"
+icon_url: "https://icons.duckduckgo.com/ip3/kixie.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://kixie.com/>\n"
+updated_at: "2026-11-21 12:49"

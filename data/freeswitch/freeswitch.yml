@@ -1,0 +1,13 @@
+name: "FreeSWITCH"
+description: "Open-source telephony platform for voice, video, and messaging applications. Used to build PBX systems, session border controllers, and contact centers. Released under the Mozilla Public License."
+source_url: "https://freeswitch.org/"
+category: "Open-Source & Self-Hosted"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+  - "voip"
+  - "sbc"
+icon_url: "https://icons.duckduckgo.com/ip3/freeswitch.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://freeswitch.org/>\n- Repository: <https://github.com/signalwire/freeswitch>\n\nLicense: MPL.\n"
+updated_at: "2026-11-21 12:49"

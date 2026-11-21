@@ -1,0 +1,12 @@
+name: "Freshdesk Contact Center"
+description: "Cloud contact center software by Freshworks for support and sales teams. Includes IVR, call routing, and real-time analytics. Paid subscription with a free trial and tiered plans."
+source_url: "https://www.freshworks.com/freshdesk-contact-center"
+category: "CCaaS Platforms"
+tags:
+  - "paid"
+  - "api"
+  - "smb"
+  - "ccaas"
+icon_url: "https://icons.duckduckgo.com/ip3/www.freshworks.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.freshworks.com/freshdesk-contact-center>\n"
+updated_at: "2026-11-21 12:49"

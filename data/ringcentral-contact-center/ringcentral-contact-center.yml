@@ -1,0 +1,13 @@
+name: "RingCentral Contact Center"
+description: "Cloud contact center solution integrated with RingCentral MVP communications. Offers omnichannel routing, IVR, and workforce engagement tools. Paid subscription with per-user and usage-based pricing."
+source_url: "https://www.ringcentral.com/"
+category: "CCaaS Platforms"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+  - "unified-communications"
+  - "ccaas"
+icon_url: "https://icons.duckduckgo.com/ip3/www.ringcentral.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.ringcentral.com/>\n"
+updated_at: "2026-11-21 12:49"
