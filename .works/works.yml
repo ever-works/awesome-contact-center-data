@@ -1,18 +1,21 @@
-company_name: "Awesome Contact Center"
+company_name: Awesome Contact Center
 content_table: true
 item_name: Item
 items_name: Items
 paging_mode: paging
 copyright_year: 2026
-name: "Awesome Contact Center"
-initial_prompt: "A curated directory of cloud contact-center (CCaaS), call-center and AI contact-center software. Include products such as Five9, Genesys Cloud, NICE CXone, Talkdesk, Amazon Connect, Twilio Flex, RingCentral Contact Center, Dialpad, Aircall, 8x8, Vonage Contact Center, Wazo, plus other notable commercial and open-source options. Categories: CCaaS Platforms, AI Contact Center, Open-Source & Self-Hosted, Workforce Management, Outbound Dialers, Quality Management. For every item capture the official website, a short factual description, pricing model (free, freemium, paid, open source), deployment (cloud or self-hosted), key features and integrations."
-providers:
-  ai: openrouter
-  search: tavily
-  pipeline: agent-pipeline
-  contentExtractor: local-content-extractor
-website_repo: "ever-works/awesome-contact-center-website"
-company_website: "https://contact-center.ever.works"
+name: Awesome Contact Center
+initial_prompt: "A curated directory of cloud contact-center (CCaaS),
+  call-center and AI contact-center software. Include products such as Five9,
+  Genesys Cloud, NICE CXone, Talkdesk, Amazon Connect, Twilio Flex, RingCentral
+  Contact Center, Dialpad, Aircall, 8x8, Vonage Contact Center, Wazo, plus other
+  notable commercial and open-source options. Categories: CCaaS Platforms, AI
+  Contact Center, Open-Source & Self-Hosted, Workforce Management, Outbound
+  Dialers, Quality Management. For every item capture the official website, a
+  short factual description, pricing model (free, freemium, paid, open source),
+  deployment (cloud or self-hosted), key features and integrations."
+website_repo: ever-works/awesome-contact-center-website
+company_website: https://contact-center.ever.works
 settings:
   categories_enabled: true
   companies_enabled: true
@@ -29,3 +32,5 @@ custom_menu:
   header: []
   footer: []
 version: 0.1.0
+activity_sync:
+  mode: pull
